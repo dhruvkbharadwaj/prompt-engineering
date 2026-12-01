@@ -1,0 +1,11 @@
+Test_Case_ID,Available_Slots,Meeting_Duration,Participant_Availability,Scheduling_Constraints,Expected_Output
+TC01,"[""9 AM - 10 AM"", ""10 AM - 11 AM"", ""2 PM - 3 PM""]","30 minutes","Dhruv and the manager are available throughout the day.","Pick the earliest slot and finish before noon.","9 AM - 10 AM"
+TC02,"[""9 AM - 10 AM"", ""11 AM - 12 PM"", ""2 PM - 3 PM""]","1 hour","Likith is busy until 10:30 AM. Manager is available all day.","Schedule after 10:30 AM and finish before 1 PM.","11 AM - 12 PM"
+TC03,"[""10 AM - 11 AM"", ""11 AM - 12 PM"", ""1 PM - 2 PM""]","1 hour","Karthik is available all day. Manager has another meeting from 10:30 AM to 11:30 AM.","Avoid the manager's meeting. Finish before 3 PM.","1 PM - 2 PM"
+TC04,"[""9 AM - 9:30 AM"", ""10 AM - 10:30 AM"", ""2 PM - 3 PM""]","1 hour","Dhanush and the manager are available during all listed slots.","Complete the meeting before 4 PM.","NO_AVAILABLE_SLOT"
+TC05,"[""9 AM - 10 AM"", ""10 AM - 11 AM"", ""11 AM - 12 PM""]","1 hour","Madhu is unavailable from 9:45 AM to 10:15 AM. Manager is free throughout.","Find a slot that works for both before noon.","11 AM - 12 PM"
+TC06,"[""8 AM - 9 AM"", ""9 AM - 10 AM"", ""10 AM - 11 AM""]","1 hour","Dhruv is available throughout. Manager is available only from 9 AM onward.","Don't schedule before 9 AM. Finish before 11 AM.","9 AM - 10 AM"
+TC07,"[""9 AM - 10 AM"", ""10 AM - 11 AM"", ""11 AM - 12 PM""]","1 hour","Likith is available only until 10 AM. Manager is free throughout the morning.","Everyone must be available. Finish before noon.","9 AM - 10 AM"
+TC08,"[""10 AM - 11 AM"", ""12 PM - 1 PM"", ""3 PM - 4 PM""]","45 minutes","Karthik is busy from 10 AM to 2 PM. Manager is available throughout.","Schedule after 2 PM and finish by 4 PM.","3 PM - 4 PM"
+TC09,"[""9 AM - 11 AM"", ""11 AM - 1 PM"", ""2 PM - 4 PM""]","90 minutes","Dhanush and the manager are available throughout the day.","Meeting should last at least 90 minutes and finish strictly before 3 PM.","9 AM - 11 AM"
+TC10,"[""9 AM - 10 AM"", ""10 AM - 11 AM"", ""1 PM - 2 PM""]","1 hour","Madhu is available all day. Manager's availability has not been confirmed.","Find the earliest possible slot before 2 PM.","NO_AVAILABLE_SLOT"
