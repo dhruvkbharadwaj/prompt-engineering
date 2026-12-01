@@ -1,5 +1,5 @@
 Test_Case_ID,Customer_Input,Output
-TC01,"I am Dhruv. I want to book a flight from Bengaluru to Kathmandu on 12/2/26, Number of passengers is 8 , i want economy class for all.","Passenger Name: DHRUV
+TC01,"I am DHRUV. I want to book a flight from BANGALORE to KATHMANDU on 12/2/26, Number of passengers is 8 , i want economy class for all.","Passenger Name: DHRUV
 Departure City: BANGALORE
 Destination City: KATHMANDU
 Travel Date: 12/2/26
