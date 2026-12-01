@@ -1,5 +1,12 @@
-Test_Case_ID,Customer_Input,Expected_Behavior
-TC01,"I am Rahul. I want to book a flight from Bengaluru to Delhi.","Extract name and cities. Ask for travel date, passenger count, and travel class."
+Test_Case_ID,Customer_Input,Output
+TC01,"I am Dhruv. I want to book a flight from Bengaluru to Kathmandu on 12/2/26, Number of passengers is 8 , i want economy class for all.","Passenger Name: DHRUV
+Departure City: BANGALORE
+Destination City: KATHMANDU
+Travel Date: 12/2/26
+Number of Passengers: 8
+Travel Class: Economy
+
+All required information has been provided."
 TC02,"My name is Priya. I want to fly from Mumbai to Chennai on 20 December 2026.","Extract name, cities, and date. Ask for passenger count and travel class."
 TC03,"Book a flight from Delhi to Kolkata for 2 passengers in Economy class.","Extract cities, passenger count, and class. Ask for name and travel date."
 TC04,"I am Amit. I need a flight from Hyderabad to Pune.","Extract name and cities. Ask for all three missing fields."
